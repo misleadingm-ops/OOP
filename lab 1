@@ -1,0 +1,36 @@
+a = int(input("Введите первое число: "))
+b = int(input("Введите второе число: "))
+print("Сложение (a + b):", a + b)
+print("Вычитание (a - b):", a - b)
+print("Умножение (a * b):", a * b)
+print("Возведение в степень (a * b):", a * b)
+print("Деление (a / b):", a / b)
+print("Целочисленное деление (a // b):", a // b)
+print("Остаток от деления (a % b):", a % b)
+
+
+
+i=1
+while i <=5:
+    print("Число:",i)
+    i+=1
+    
+for i in range(5,0,-1):
+    print("Число:",i)
+
+
+lst = [1, 2, 3]
+print("Исходный:", lst)
+print("Обратное:", lst[::-1])
+
+def list_sort(lst):
+    return sorted(lst, key=abs, reverse=True)
+
+print("Абсольютное:",list_sort([-69, -11, 0, 1, 69, -667]))
+
+def change(lst):
+    if len(lst) >= 2:
+        lst[0], lst[-1] = lst[-1], lst[0]
+    return lst
+
+print("Реверс",change([1, 2, 3, 4, 5]))
